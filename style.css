@@ -1,0 +1,54 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(90deg, #267773, #0a6341);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+/* Seções */
+section {
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Títulos */
+h2 {
+    color: #0a6341;
+    border-left: 5px solid #267773;
+    padding-left: 10px;
+}
+
+/* Listas */
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* Destaque ao passar o mouse */
+section:hover {
+    transform: scale(1.01);
+    transition: 0.3s;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #0a6341;
+    color: white;
+    margin-top: 30px;
+}
